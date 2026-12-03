@@ -12,7 +12,10 @@
   "main": "index.js",
   "scripts": {
     "start": "node src/app.js",
-    "dev": "nodemon src/app.js"
+    "dev": "nodemon src/app.js",
+    "dev:ep-03": "nodemon practice/ep-03.js",
+    "dev:ep-04": "nodemon practice/ep-04.js",
+    "dev:ep-05": "nodemon practice/ep-05.js"
   },
   "dependencies": {
     "express": "^4.22.3"
