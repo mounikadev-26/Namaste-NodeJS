@@ -1,7 +1,8 @@
-const { MongoClient } = require("mongodb");
+require("dotenv").config();
 
-const url =
-  "mongodb+srv://vemulamounika540_db_user:0qrfFyyG5oFhpgX2@cluster0.4tmbvec.mongodb.net/";
+const { MongoClient, ObjectId } = require("mongodb");
+
+const url = process.env.MONGODB_URI;
 
 const client = new MongoClient(url);
 
